@@ -27,4 +27,4 @@ def word_to_excel(file_path):
     pd.DataFrame(questions).to_excel("suallar.xlsx", index=False)
     print("Suallar (A-E variantları ilə) 'suallar.xlsx' faylına köçürüldü!")
 
-word_to_excel("testArxitektura.docx")
+word_to_excel("testModell.docx")

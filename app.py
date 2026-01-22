@@ -36,13 +36,13 @@ start_idx = st.session_state.current_page * QUESTIONS_PER_PAGE
 end_idx = start_idx + QUESTIONS_PER_PAGE
 current_questions = st.session_state.all_questions[start_idx:end_idx]
 
-st.title("💻 Kompüterin arxitekturası")
+st.title("💻 Obyektlərin modelləşdirilməsi")
 st.write(f"Suallar: {start_idx + 1} - {min(end_idx, len(st.session_state.all_questions))}")
 st.write("---")
 
 # Sualların inşası
 for i, q in enumerate(current_questions):
-    st.markdown(f"**{start_idx + i + 1}.** {q['sual_metni']}")
+    st.markdown(f"**{q['sual_metni']}**")
     
     choice = st.radio(
         "Variant seçin:",
